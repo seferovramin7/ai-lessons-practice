@@ -1,0 +1,15 @@
+# Virtual Environments
+.venv/
+venv/
+ENV/
+
+# Database
+*.db
+*.sqlite3
+
+# Environment secrets
+.env
+
+# Python bytecode
+__pycache__/
+*.pyc
