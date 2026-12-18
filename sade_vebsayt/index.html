@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Python-un əsas mövzuları: qısa izah və kod nümunələri.">
+  <title>Python dərsləri</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Python dərsləri</h1>
+    <p>Altı əsas mövzu. Hərəsi üçün qısa izah və işlək kod nümunəsi.</p>
+  </header>
+
+  <main>
+    <nav id="topics" aria-label="Mövzular"></nav>
+
+    <article aria-live="polite">
+      <h2 id="title"></h2>
+      <p id="text"></p>
+      <h3>Kod</h3>
+      <pre><code id="code"></code></pre>
+      <button id="toggle" type="button" aria-expanded="false" aria-controls="output">Nəticəni göstər</button>
+      <pre id="output" hidden></pre>
+    </article>
+  </main>
+
+  <noscript>Mövzuları görmək üçün JavaScript-i aktiv edin.</noscript>
+  <script src="script.js"></script>
+</body>
+</html>
